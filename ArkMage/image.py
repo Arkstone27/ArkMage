@@ -123,7 +123,7 @@ def ouvrir_image(chemin=""):
     if not QApplication.instance():
         app = QApplication(sys.argv)
 
-    chemin = QFileDialog.getOpenFileName(None, "Selectionner une image", "", "Images (*.png *.jpg *.jpeg, *.jxl)")[0]
+    if chemin == "":chemin = QFileDialog.getOpenFileName(None, "Selectionner une image", "", "Images (*.png *.jpg *.jpeg, *.jxl)")[0]
     
     if chemin == "":chemin = Path("test.jpg")
 
